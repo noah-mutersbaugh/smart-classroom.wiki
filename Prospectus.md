@@ -4,9 +4,13 @@
 
 **David P:** David is a computer science major with a mechanical and computer engineering background. He looks to find opportunities that will use the combination of these technical skills, while also developing his own product. He had been working for Criterion Automation as a Mechanical Engineer, but over the past year and a half has taken on a Full Stack Software Engineering role. At Criterion Automation he was the main developer on a COVID screening kiosk, the kiosk would use sensors to answer questions that were typically asked to enter buildings as well as utilize a temperature sensor to read the temperature of the subject. He had also used this kiosk to develop a timeclock system that would utilize RFID to clock in and clock out of the kiosk. Because of this role change he has become proficient in C#, Java, Javascript, SQL, C/C++ as well as developing UI, graphical assets, and database management.
 
+**Noah M:** Noah has spent a majority of his career in web app development, though he started as an engineering major at GVSU. After working on web applications, he decided to switch over to software development from engineering, though he still takes a great deal of interest in the physical aspect of how technology works and interacts with humans. During his time as a web app developer for Freshwater Digital, he worked on several prototypes that utilized his skills in engineering. One in particular required the combination of sensors, cameras, and software to track the human frame and allow the user to select items on a wall using LED strip indicators. Most recently, he's taken a role as a Data Analyst at Spectrum Health and is looking forward to learning more about database management and analytics.
+
 ## Anticipation of Growth Areas
 
 **David P:** David would like to further his knowledge of web application development, seeing this as the perfect opportunity to do so. He would also need to familiarize himself with speaking with devices through TCP IP. While this is new to him, he has experience in talking to devices through serial, so talking through TCP would be a new experience for him. He would also like to grow in product development in a team environment. 
+
+**Noah M:** In this project, Noah looks forward to learning and exercising professional project management practices and techniques, as well as forming professional relationships to increase his networking skills. From a technical standpoint, he hopes he can implement some newer web app development technologies than he's used in the past and learn more about practical, small-scale database creation and management.
 
 # Project Description
 
