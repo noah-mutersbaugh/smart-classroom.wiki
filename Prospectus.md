@@ -1,5 +1,4 @@
 # Team Description
-***
 
 ## Summary of Technical Strengths
 
@@ -8,4 +7,14 @@
 ## Anticipation of Growth Areas
 
 **David P:** David would like to further his knowledge of web application development, seeing this as the perfect opportunity to do so. He would also need to familiarize himself with speaking with devices through TCP IP. While this is new to him, he has experience in talking to devices through serial, so talking through TCP would be a new experience for him. He would also like to grow in product development in a team environment. 
+
+# Project Description
+
+## Background
+
+## Description of Intended Features/Backlog
+
+## Anticipated Platform/Tooling
+
+# Relevant Ethical Principles 
 
