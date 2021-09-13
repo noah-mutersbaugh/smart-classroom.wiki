@@ -22,12 +22,15 @@ Classrooms are quickly becoming a thing of the past, especially when it comes to
 
 ## Anticipated Platform/Tooling
 * Interfacing with the following classroom technologies through TCP/IP or serial
-* * Extron ShareLink Pro 500 – Wireless Sharing
-* * Shure MXA910 – Ceiling Microphone Array
-* * Epson PowerLite L510U – Projectors (4 in MAK B and 3 in DEV)
-* * 1Beyond AutoTracker 3 – Auto-tracking camera
-* * 1Beyond PTZ-IP Camera – PTZ Camera
-* * Document Camera
+  * Extron ShareLink Pro 500 – Wireless Sharing
+  * Shure MXA910 – Ceiling Microphone Array
+  * Epson PowerLite L510U – Projectors (4 in MAK B and 3 in DEV)
+  * 1Beyond AutoTracker 3 – Auto-tracking camera
+  * 1Beyond PTZ-IP Camera – PTZ Camera
+  * Document Camera
+  * Logitech Rally Plus Microphones – Ceiling Microphone Drops
+  * Logitech Rally Plus – PTZ Camera
+  * Logitech Scribe – Whiteboard Camera
 
 # Relevant Ethical Principles 
 
