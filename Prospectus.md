@@ -1,3 +1,6 @@
+# Team Description
+***
+
 ## Summary of Technical Strengths
 
 **David P:** David is a computer science major with a mechanical and computer engineering background. He looks to find opportunities that will use the combination of these technical skills, while also developing his own product. He had been working for Criterion Automation as a Mechanical Engineer, but over the past year and a half has taken on a Full Stack Software Engineering role. At Criterion Automation he was the main developer on a COVID screening kiosk, the kiosk would use sensors to answer questions that were typically asked to enter buildings as well as utilize a temperature sensor to read the temperature of the subject. He had also used this kiosk to develop a timeclock system that would utilize RFID to clock in and clock out of the kiosk. Because of this role change he has become proficient in C#, Java, Javascript, SQL, C/C++ as well as developing UI, graphical assets, and database management.
