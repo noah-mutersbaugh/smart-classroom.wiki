@@ -18,7 +18,7 @@ Classrooms are quickly becoming a thing of the past, especially when it comes to
 2. Complete control over technologies in the classroom utilizing their features
 3. Secure authentication of current professor in classroom
 4. Logging of time and space when technology is used
-5. - stretch goal - API
+5. stretch goal: API
 
 ## Anticipated Platform/Tooling
 
