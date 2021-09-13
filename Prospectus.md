@@ -11,6 +11,7 @@
 # Project Description
 
 ## Background
+Classrooms are quickly becoming a thing of the past, especially when it comes to their tech. With the COVID pandemic since the start of 2020, classrooms have been moved out of favor with some students, while others prefer the in class style learning. In most universities, classrooms weren't built to handle this new wave of students. To get brought back up to speed with the times, we need ways to make our classrooms intelligent, to be ever changing to how a class must be taught. What we intend to bring to classrooms, is professor control to make those changes to their liking and to preset these controls to each professors teaching style.
 
 ## Description of Intended Features/Backlog
 
