@@ -38,3 +38,11 @@ Classrooms are quickly becoming a thing of the past, especially when it comes to
 
 # Relevant Ethical Principles 
 
+1.1: Contribute to society and to human well-being, acknowledging that all people are stakeholders in computing.
+1.4 Be fair and take action not to discriminate.
+1.5 Respect the work required to produce new ideas, inventions, creative works, and computing artifacts.
+1.7 Honor confidentiality.
+2.4 Accept and provide appropriate professional review.
+2.9 Design and implement systems that are robustly and usably secure.
+3.3 Manage personnel and resources to enhance the quality of working life.
+3.5 Create opportunities for members of the organization or group to grow as professionals.
