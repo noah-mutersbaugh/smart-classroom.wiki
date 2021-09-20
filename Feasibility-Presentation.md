@@ -1,1 +1,1 @@
-[Feasibility Presentation](files/Smart Classroom.pptx "Feasibility Presentation pptx")
+[Feasibility Presentation](wiki/files/Smart Classroom.pptx)
