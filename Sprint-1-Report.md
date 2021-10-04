@@ -1,4 +1,4 @@
-Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
+(Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
 
 # Intended Progress:
 Team Smart Classroom's first sprint planned to create the beginnings of a front-end and initial implementation of a backend for a web application for demonstration to their sponsors.
@@ -23,6 +23,7 @@ For David, connecting the database to the web application proved more involved t
 # Projected Progress
 Noah thinks that the groundwork has been laid for the project to really take-off from here. After several meetings, discussions, research, and code implementation, the team is ready to see significant progress with the web application and begin moving toward in-person testing of hardware. We expect to see a sharp increase in velocity for the next sprint in order to have something tangible that our sponsors can play with. He intends to work on getting a definite answer for supplying technology soon so that the scope can be adjusted if needed. Since we had to wait a bit on certain meetings previously, we want to avoid that waiting time as much as possible from here on out.
 
+For Mohammad, it was learning the html, css , vue.js, and javascript. Although they are not difficult subjects to understand they sure do require a lot of time to learn it, so mastering the art of time management has been a struggle. Some issues has also  with setting up local webserver and computer memory filling up. The current assumption is that the computer running the webserver does not have enough ram, so possibly using a machine with more RAM might fix the problem 
 # Update of Burn Down Chart:
 
 # Teamwork Reflections:
