@@ -1,4 +1,4 @@
-Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
+(Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
 
 # Intended Progress:
 Team Smart Classroom's first sprint planned to create the beginnings of a front-end and initial implementation of a backend for a web application for demonstration to their sponsors.
@@ -12,14 +12,13 @@ Mohammad worked hard on learning the concepts surrounding the Vue.js framework a
 # Progress Reflection:
 Noah's used Vue2 for much of his career developing applications, but since Vue3 was released a year ago he wanted to spend some time testing and seeing how feasible it might be for this project. After testing and research, he decided that it would be better to stick with Vue2 for now for what would essentially be a proof of concept idea. Since much of this time has been spent meeting with technical professionals at GVSU to glean information on how to successfully handle the project, he's happy that each meeting has gone well and generated incredibly helpful information and formed strong professional relationships. He recognizes there's still a long way to go, but is extremely happy with the progress we've made and with how many teams have gotten involved to assist in our needs. 
 
-It's necessary to note here that our meetings allowed us to understand the limitations of the gvsu.edu domain, the web development team's willingness to implement our project within that domain once we have a working prototype, the IT department's involvement in supplying us with equipment, and our sponsors setting up a location for testing. All of these teams working together will be integral to the success of the project, so it's very important to continue to have constant communication of any roadblocks that might arise.
-
 # Problems Encountered:
-For Noah, WSL and Vue.js caused some issues initial installation and testing, causing a large slowdown on development. Once that situation was solved, he was able to get things up and running for the team to start development and implementing their scheduled tasks. He's struggling with scheduling time to do Agile and SCRUM training and apply them to this project, but has been available and readily involved in discussion with his teammates and coordinating emails and meetings with technical teams from GVSU.
+
+For Noah, WSL and Vue.js caused some issues initial installation and testing, causing a large slowdown on development. Once that situation was solved, he was able to get things up and running for the team to start development and implementing their scheduled tasks. He's struggling with scheduling time to do Agile and SCRUM training and apply them to this project, but has been available and readily involved in discussion with his teammates. 
+
+For David, connecting the database to the web application proved more involved than anticipated. Although it is a hosted database without the need of an additional server, some utilities are still needed such as express and mongoose to attach the database correctly with MongoDB, otherwise a DNS error is encountered. This increases the amount of time needed to implement this, but still gives the team plenty of time to do so.
 
 # Projected Progress
-
-Noah thinks that the groundwork has been laid for the project to really take-off from here. After several meetings, discussions, research, and code implementation, the team is ready to see significant progress with the web application and begin moving toward in-person testing of hardware. We expect to see a sharp increase in velocity for the next sprint in order to have something tangible that our sponsors can play with. 
 
 # Update of Burn Down Chart:
 
