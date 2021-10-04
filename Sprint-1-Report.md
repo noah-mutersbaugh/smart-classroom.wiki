@@ -1,4 +1,4 @@
-(Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
+Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
 
 # Intended Progress:
 Team Smart Classroom's first sprint planned to create the beginnings of a front-end and initial implementation of a backend for a web application for demonstration to their sponsors.
