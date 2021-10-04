@@ -41,5 +41,7 @@ In Noah's opinion, the team has done a great job of working on their assigned ta
 
 David thinks Communication has become better as the project becomes fleshed out. If problems come up that another team member has more experience in, they are always there to help out. As a team we know what time each other is available and make sure that we work around those schedules. Each member is doing their best to work on their part of the project, Noah with the skeleton, David with the Database, Mohammad with individual pages.
 
+Mohammad believes that we are still learning our limitations as technology required for customers demand is not available. So working together to find alternatives for the customer has came in clutch.  
+
 # Conclusion:
 Overall, the team has done a good job doing research, testing, and laying the foundation for a solid web application. A basic application has been implemented and instantly saw features being added to incorporate external tasks (database, Vue.js, CSS structures). Interpersonal communication has been a massive factor in securing support from technical teams at GVSU. While they work on providing us the requested technology, the team will be working hard on adding features to the web application. The only obstacle they see at the moment is integrating directly into the classroom technology, but that's only due to not having the ability to test yet. 
