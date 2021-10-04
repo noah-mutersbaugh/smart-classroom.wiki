@@ -19,10 +19,12 @@ For Noah, WSL and Vue.js caused some issues initial installation and testing, ca
 For David, connecting the database to the web application proved more involved than anticipated. Although it is a hosted database without the need of an additional server, some utilities are still needed such as express and mongoose to attach the database correctly with MongoDB, otherwise a DNS error is encountered. This increases the amount of time needed to implement this, but still gives the team plenty of time to do so.
 
 # Projected Progress
-Noah thinks that the groundwork has been laid for the project to really take-off from here. After several meetings, discussions, research, and code implementation, the team is ready to see significant progress with the web application and begin moving toward in-person testing of hardware. We expect to see a sharp increase in velocity for the next sprint in order to have something tangible that our sponsors can play with. He intends to work on getting a definite answer 
+Noah thinks that the groundwork has been laid for the project to really take-off from here. After several meetings, discussions, research, and code implementation, the team is ready to see significant progress with the web application and begin moving toward in-person testing of hardware. We expect to see a sharp increase in velocity for the next sprint in order to have something tangible that our sponsors can play with. He intends to work on getting a definite answer for supplying technology soon so that the scope can be adjusted if needed. Since we had to wait a bit on certain meetings previously, we want to avoid that waiting time as much as possible from here on out.
 
 # Update of Burn Down Chart:
 
 # Teamwork Reflections:
+In Noah's opinion, the team has done a great job of working on their assigned tasks and bringing up any issue they might be running into. He's hoping that we can continue to communicate problems, solutions, exciting moments, and any ideas that might make this project even better than expected.
 
 # Conclusion:
+Overall, the team has done a good job doing research, testing, and laying the foundation for a solid web application. A basic application has been implemented and instantly saw features being added to incorporate external tasks (database, Vue.js, CSS structures). Interpersonal communication has been a massive factor in securing support from technical teams at GVSU. While they work on providing us the requested technology, the team will be working hard on adding features to the web application. The only obstacle they see at the moment is integrating directly into the classroom technology, but that's only due to not having the ability to test yet. 
