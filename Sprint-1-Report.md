@@ -19,6 +19,7 @@ For Noah, WSL and Vue.js caused some issues initial installation and testing, ca
 For David, connecting the database to the web application proved more involved than anticipated. Although it is a hosted database without the need of an additional server, some utilities are still needed such as express and mongoose to attach the database correctly with MongoDB, otherwise a DNS error is encountered. This increases the amount of time needed to implement this, but still gives the team plenty of time to do so.
 
 # Projected Progress
+Noah thinks that the groundwork has been laid for the project to really take-off from here. After several meetings, discussions, research, and code implementation, the team is ready to see significant progress with the web application and begin moving toward in-person testing of hardware. We expect to see a sharp increase in velocity for the next sprint in order to have something tangible that our sponsors can play with. He intends to work on getting a definite answer 
 
 # Update of Burn Down Chart:
 
