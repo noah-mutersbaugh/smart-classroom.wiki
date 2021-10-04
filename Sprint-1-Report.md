@@ -1,11 +1,20 @@
 (Prepared by: Noah Mutersbaugh, David Powers, and Mohammad Saleh
 
 # Intended Progress:
+Team Smart Classroom's first sprint planned to create the beginnings of a front-end and initial implementation of a backend for a web application for demonstration to their sponsors.
 
+Noah's primary objective was to get everyone ready with installation and setup of a Vue.js web application which included a router, hot module reloading for development, and a standard of structure of organization.
+
+David was tasked with creating the structure of our Mongo Database and determine how we'll implement its functionality to the web app.
+
+Mohammad worked hard on learning the concepts surrounding the Vue.js framework as well as creating separate pages in the router so the user can navigate through without issue.
 
 # Progress Reflection:
+Noah's used Vue2 for much of his career developing applications, but since Vue3 was released a year ago he wanted to spend some time testing and seeing how feasible it might be for this project. After testing and research, he decided that it would be better to stick with Vue2 for now for what would essentially be a proof of concept idea. Since much of this time has been spent meeting with technical professionals at GVSU to glean information on how to successfully handle the project, he's happy that each meeting has gone well and generated incredibly helpful information and formed strong professional relationships. He recognizes there's still a long way to go, but is extremely happy with the progress we've made and with how many teams have gotten involved to assist in our needs. 
 
 # Problems Encountered:
+
+For Noah, WSL and Vue.js caused some issues initial installation and testing, causing a large slowdown on development. Once that situation was solved, he was able to get things up and running for the team to start development and implementing their scheduled tasks. He's struggling with scheduling time to do Agile and SCRUM training and apply them to this project, but has been available and readily involved in discussion with his teammates. 
 
 # Projected Progress
 
