@@ -31,10 +31,10 @@ Noah thinks that the groundwork has been laid for the project to really take-off
 
 David believes that because this project is back-load heavy, getting going with the first couple sprints is going to be harder as we don’t fully have the information we need to implement features that are required. He believes that the velocity of the sprints will increase as the project continues allowing the project to be a success. Currently our goal is to develop and attach the database for a classroom inventory of technology and we should be on track to accomplish this even at the current velocity.
 
-Mohammad is confident that the frontend of this project will bring will work well with the backend. As well provide a space not only faculty can use to sign in but for future investors to browse through and see what this smart classroom is capable of. As the project moves forward, so will progess and these sprints keep coming. 
+Mohammad is confident that the frontend of this project will bring will work well with the backend. As well provide a space not only faculty can use to sign in but for future investors to browse through and see what this smart classroom is capable of. As the project moves forward, so will progress and these sprints keep coming. 
 
 # Update of Burn Down Chart:
-Our burndown chart was highly underutilized during this sprint. We will be incorporating this in future sprints to keep better track of specific tasks and responsibilities, as well as to more closely analyze our position within the sprint and project as a whole.
+Our burndown chart was highly underutilized during this sprint. We will be incorporating this in future sprints to keep better track of specific tasks and responsibilities, as well as to more closely analyze our position within the sprint and project as a whole. We've since implemented a sprint burndown chart and included all of our sprint 1 completions, as well as completed a plan for our sprint 2. This is reflected in our Zenhub sprint burndown.
 
 # Teamwork Reflections:
 In Noah's opinion, the team has done a great job of working on their assigned tasks and bringing up any issue they might be running into. He's hoping that we can continue to communicate problems, solutions, exciting moments, and any ideas that might make this project even better than expected.
