@@ -35,6 +35,8 @@ Mohammad believes the web application will need continued refinement as we start
 
 # Update of Burn Down Chart:
 
+[[https://github.com/noah-mutersbaugh/smart-classroom/blob/Assets/Images/Sprint2_Burndown.png|alt=sprint2_burndown]]
+
 # Teamwork Reflections:
 
 David thinks Communication as a team could be a little better, but overall, it hasn’t been bad. The start of the sprint started out strong, but as things were knocked off the list communication died down. David’s health has been an ongoing issue, although he still is able to get the work done, it is still a small concern.
