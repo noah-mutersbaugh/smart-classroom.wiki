@@ -35,7 +35,7 @@ Mohammad believes the web application will need continued refinement as we start
 
 # Update of Burn Down Chart:
 
-[[https://github.com/noah-mutersbaugh/smart-classroom/blob/Assets/Images/Sprint2_Burndown.png|alt=sprint2_burndown]]
+[[https://github.com/noah-mutersbaugh/smart-classroom/blob/development/Assets/Images/Sprint2_Burndown.png|alt=sprint2_burndown]]
 
 # Teamwork Reflections:
 
