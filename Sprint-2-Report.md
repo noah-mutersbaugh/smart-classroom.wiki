@@ -6,7 +6,7 @@ David was tasked with finishing up the attachment of the MongoDB database to our
 
 Noah's responsibilities for this sprint were to implement a global CSS standard, create and adjust components, oversee ZenHub activities, and organize meetings with teams at GVSU. 
 
-Mohammad was tasked with creating his share of the front end of the web application.
+Mohammad was tasked with creating his share of the front end of the web application. He created the page for a map, an FAQ, and a setting from the different functionalities. 
 
 # Progress Reflection:
 
@@ -23,7 +23,7 @@ For David, connecting the database to the web application continued to prove dif
 
 Noah saw very few problems this sprint. Although the Sprint Burndown Chart stays stagnant in the first week due to a difficult project in a shared class, the team's second week had significant progress.
 
-For Mohammad, not knowing anything about web applications. Setting aside the time to learn allowed me to get to know it, the reflection of the components created on the web application was a great benchmark of material learned. 
+For Mohammad, it was not knowing anything about web applications. Setting aside the time to learn allowed him to learn it, the reflection of the components created on the web application was a great benchmark of material learned. 
 
 # Projected Progress
 
@@ -31,7 +31,7 @@ David believes that although we broke ground on our web application and have a g
 
 Noah knows that the next sprint will be a secondary "set-up" sprint to begin physical testing of equipment and integration. The web app as-is is simply a front-end display with some information flowing from a database, but the next two sprints will cover connectivity to an "instructor station." Once we're given the go-ahead on GVSU's single-sign-on, equipment is acquired and an internal hosting solution is secured, our integration work can begin.
 
-Mohammad believes the web application will need continued refinement as we start to set up the backend with the front end
+Mohammad believes the web application will need continued refinement as we start to set up the backend with the front end. Particularly the settings component, as sprint 3 begins the setting component will allow the user open tech setting from the web app.
 
 # Update of Burn Down Chart:
 
