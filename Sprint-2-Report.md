@@ -44,5 +44,3 @@ David thinks Communication as a team could be a little better, but overall, it h
 Noah's glad that he can rely on the team to complete tasks on time and with great results. Even though David's health has knocked him down a couple times, he's still responsive and producing phenomenal code.
 
 Mohammad is happy that David and Noah are great resources, they make a great environment to learn. 
-
-# Conclusion:
