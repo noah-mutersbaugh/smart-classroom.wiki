@@ -1,2 +1,2 @@
-[PowerPoint](https://github.com/noah-mutersbaugh/smart-classroom/blob/development/Assets/Presentations/Smart%20Classroom%20Poster.pptx)
+[PowerPoint](https://github.com/noah-mutersbaugh/smart-classroom/blob/development/Assets/Presentations/Smart%20Classroom%20Poster.pptx) </br>
 [PDF](https://github.com/noah-mutersbaugh/smart-classroom/blob/development/Assets/Presentations/Smart%20Classroom%20Poster.pptx.pdf)
