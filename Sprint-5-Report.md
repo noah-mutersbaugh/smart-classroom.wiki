@@ -34,7 +34,7 @@ There are several deliverables that are due in the next two weeks. Anything that
 
 # Update of Burn Down Chart:
 
-
+![Sprint 5 Burndown Chart](https://github.com/noah-mutersbaugh/smart-classroom/blob/development/Assets/Images/Sprint5_Burndown.png)
 
 # Teamwork Reflections:
 
